@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: #000000;
+}
+
+#nav-container {
+    height: 7%;
+    width: 100%;
+    padding: 40px 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#main-logo {
+    position: relative;
+    transform: translateY(-15%);
+}
+
+#main-nav {
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav {
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff
+}
+
+button {
+    height: 47px;
+    width: 135px;
+    background-color: #171717;
+    color: #fff;
+    border: none;
+    font-weight: 500;
+    font-size: 17px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #0a0a0a;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+#hero-text {
+    color: #fff;
+    font-size: 120px;
+    font-weight: 700;
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#blog-type-container {
+    height: 40px;
+    width: 460px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 32%;
+    left: 50%;
+    transform: translateX(-48%);
+    justify-content: space-evenly;
+}
+
+.blog-type {
+    height: 100%;
+    width: fit-content;
+    padding: 20px;
+    background-color: #4b4a4a;
+    color: #fff;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 25px;
+}
+
+#All:hover {
+    background-color: #FE4909;
+    transition: 0.3s;
+}
+
+#Tech:hover {
+    background-color: #FE4909;
+    transition: 0.3s;
+}
+
+#SaaS:hover {
+    background-color: #FE4909;
+    transition: 0.3s;
+}
+
+#Marketing:hover {
+    background-color: #FE4909;
+    transition: 0.3s;
+}
+
+#blog-container {
+    height: 42%;
+    width: 52%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-49%, -24%);
+}
+
+.blogs {
+    height: 100%;
+    width: 32.4%;
+    background-color: #0E0E0E;
+    border-radius: 20px;
+    position: relative;
+}
+
+/* .blogs::before {
+    content: "";
+    height: 50%;
+    width: 32.5%;
+    position: absolute;
+    border-radius: 20px;
+    background-color: #fff;
+} */
+
+#Tech-blog::before {
+    content: "";
+    height: 58%;
+    width: 100%;
+    position: absolute;
+    border-radius: 20px;
+    background-image: url(./images/tech-blog.png);
+}
+
+#SaaS-blog::before {
+    content: "";
+    height: 58%;
+    width: 100%;
+    position: absolute;
+    border-radius: 20px;
+    background-image: url(./images/saas-blog.png);
+}
+
+#Marketing-blog::before {
+    content: "";
+    height: 58%;
+    width: 100%;
+    position: absolute;
+    border-radius: 20px;
+    background-image: url(./images/marketing-blog.png);
+}
+
+.blog-details {
+    height: 42%;
+    width: 100%;
+    position: absolute;
+    top: 55%;
+    color: #fff;
+    padding: 25px 20px;
+}
+
+.inner-blog-type {
+    height: fit-content;
+    width: fit-content;
+    font-weight: 600;
+    color: #AF6245;
+    background-color: #5B1F0C;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.blog-heading {
+    padding-top: 15px;
+    font-size: 20px;
+}
+
+.blog-date {
+    padding-top: 15px;
+}
